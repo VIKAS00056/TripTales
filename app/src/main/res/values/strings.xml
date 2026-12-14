@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">TripTales</string>
+    <string name="app_tagline">Explore journeys. Share experiences. Plan smarter.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_add_trip">Add Trip</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Authentication -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your travel journey</string>
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join TripTales to share and explore trips</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="logout">Logout</string>
+
+    <!-- Home Dashboard -->
+    <string name="greeting_hello">Hello, Explorer 👋</string>
+    <string name="search_hint">Where do you want to go next?</string>
+    <string name="popular_destinations">Popular Destinations</string>
+    <string name="trending_trips">Trending Trips</string>
+    <string name="recently_uploaded">Recently Shared Trips</string>
+    <string name="budget_friendly">Budget-Friendly Trips</string>
+    <string name="categories">Travel Categories</string>
+    <string name="view_all">View All</string>
+
+    <!-- Categories -->
+    <string name="cat_adventure">Adventure</string>
+    <string name="cat_nature">Nature</string>
+    <string name="cat_beach">Beach</string>
+    <string name="cat_historical">Historical</string>
+    <string name="cat_religious">Religious</string>
+    <string name="cat_road_trips">Road Trips</string>
+    <string name="cat_trekking">Trekking</string>
+    <string name="cat_wildlife">Wildlife</string>
+
+    <!-- Explore & Filter -->
+    <string name="filter_trips">Filter Trips</string>
+    <string name="apply_filters">Apply Filters</string>
+    <string name="reset_filters">Reset</string>
+    <string name="sort_by">Sort By</string>
+    <string name="sort_latest">Latest First</string>
+    <string name="sort_popular">Most Popular</string>
+    <string name="sort_budget_low">Budget: Low to High</string>
+    <string name="sort_budget_high">Budget: High to Low</string>
+    <string name="filter_budget_range">Budget Range (₹)</string>
+    <string name="filter_duration">Trip Duration</string>
+    <string name="filter_transport">Transportation</string>
+
+    <!-- Add Trip -->
+    <string name="title_add_trip">Share Your Trip</string>
+    <string name="subtitle_add_trip">Help fellow travellers plan their journey</string>
+    <string name="section_basic_info">1. Basic Information</string>
+    <string name="trip_title">Trip Title (e.g., 5 Days in Manali)</string>
+    <string name="starting_location">Starting Location</string>
+    <string name="destination">Destination</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="num_days">Number of Days</string>
+    <string name="num_travellers">Number of Travellers</string>
+    <string name="trip_description">Trip Overview &amp; Summary</string>
+
+    <string name="section_route">2. Route &amp; Stops</string>
+    <string name="intermediate_stops">Intermediate Stops (Comma separated)</string>
+    <string name="route_description">Route Description &amp; Tips</string>
+
+    <string name="section_transportation">3. Transportation Details</string>
+    <string name="transport_type">Primary Transport</string>
+    <string name="transport_cost">Transport Cost (₹)</string>
+
+    <string name="section_accommodation">4. Accommodation</string>
+    <string name="hotel_name">Hotel / Stay Name</string>
+    <string name="accommodation_type">Stay Type (Hotel, Hostel, Resort, Homestay)</string>
+    <string name="num_nights">Number of Nights</string>
+    <string name="stay_cost_per_person">Cost Per Person (₹)</string>
+    <string name="stay_review">Stay Review &amp; Recommendation</string>
+
+    <string name="section_food">5. Food &amp; Local Cuisine</string>
+    <string name="restaurant_recommendations">Recommended Eateries / Cafes</string>
+    <string name="famous_local_food">Must-Try Local Food</string>
+    <string name="food_expenditure">Approx Food Expense (₹)</string>
+    <string name="food_tips">Food Tips</string>
+
+    <string name="section_expenses">6. Expense Management</string>
+    <string name="expense_transport">Transportation (₹)</string>
+    <string name="expense_stay">Accommodation (₹)</string>
+    <string name="expense_food">Food &amp; Drinks (₹)</string>
+    <string name="expense_tickets">Entry Tickets &amp; Sightseeing (₹)</string>
+    <string name="expense_activities">Activities &amp; Sports (₹)</string>
+    <string name="expense_shopping">Shopping (₹)</string>
+    <string name="expense_other">Other Expenses (₹)</string>
+    <string name="total_calculated_expense">Total Estimated Expense: ₹0</string>
+    <string name="cost_per_person_calculated">Cost Per Person: ₹0</string>
+
+    <string name="section_experience">7. Travel Experience &amp; Tips</string>
+    <string name="best_moments">Best Moments</string>
+    <string name="problems_faced">Challenges / Problems Faced</string>
+    <string name="things_to_avoid">Things to Avoid / Warnings</string>
+    <string name="travel_tips">Helpful Travel Tips</string>
+    <string name="best_time_to_visit">Best Time of Year to Visit</string>
+
+    <string name="btn_save_draft">Save Draft</string>
+    <string name="btn_publish_trip">Publish Trip</string>
+
+    <!-- Trip Details -->
+    <string name="likes_count">%d Likes</string>
+    <string name="comments_count">%d Comments</string>
+    <string name="cost_per_person_badge">₹%s / person</string>
+    <string name="days_badge">%d Days</string>
+    <string name="written_by">Shared by %s</string>
+
+    <!-- Saved Trips -->
+    <string name="saved_trips_title">Bookmarked Trips</string>
+    <string name="no_saved_trips">No saved trips yet.\nExplore trips and tap bookmark to plan your journey!</string>
+
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="my_trips">My Published Trips</string>
+    <string name="bio_placeholder">Traveller, story-teller, explorer of hidden gems.</string>
+
+    <!-- Common -->
+    <string name="rupee_symbol">₹</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+    <string name="no_results">No matching trips found</string>
+</resources>

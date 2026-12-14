@@ -1,0 +1,46 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base dark application theme -->
+    <style name="Base.Theme.TripTales" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+
+        <!-- Background & Surface -->
+        <item name="android:windowBackground">@color/night_background</item>
+        <item name="colorSurface">@color/night_surface</item>
+        <item name="colorOnSurface">@color/night_text_primary</item>
+        <item name="colorOnBackground">@color/night_text_primary</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- Text Colors & Input Typing Colors -->
+        <item name="android:textColor">@color/night_text_primary</item>
+        <item name="android:textColorPrimary">@color/night_text_primary</item>
+        <item name="android:textColorSecondary">@color/night_text_secondary</item>
+        <item name="android:textColorHint">@color/night_text_hint</item>
+        <item name="android:editTextColor">@color/night_text_primary</item>
+        <item name="editTextColor">@color/night_text_primary</item>
+
+        <!-- Status bar styling -->
+        <item name="android:statusBarColor">@color/night_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Component Styles -->
+        <item name="bottomNavigationStyle">@style/Widget.TripTales.BottomNavigationView</item>
+        <item name="textInputStyle">@style/Widget.TripTales.TextInputLayout</item>
+        <item name="android:editTextStyle">@style/Widget.TripTales.EditText</item>
+        <item name="editTextStyle">@style/Widget.TripTales.EditText</item>
+    </style>
+
+    <style name="Theme.TripTales" parent="Base.Theme.TripTales" />
+
+    <!-- Custom EditText Style for dark mode -->
+    <style name="Widget.TripTales.EditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/night_text_primary</item>
+        <item name="android:textColorHint">@color/night_text_hint</item>
+        <item name="android:textColorHighlight">@color/primary_dark</item>
+    </style>
+</resources>

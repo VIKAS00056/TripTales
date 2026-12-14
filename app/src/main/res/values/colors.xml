@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette (Forest Green) -->
+    <color name="primary">#205C46</color>
+    <color name="primary_dark">#153E2F</color>
+    <color name="primary_light">#E8F0EC</color>
+    <color name="primary_variant">#2E775B</color>
+
+    <!-- Secondary Palette (Sky Blue) -->
+    <color name="secondary">#77A9C4</color>
+    <color name="secondary_dark">#5587A1</color>
+    <color name="secondary_light">#EAF2F6</color>
+
+    <!-- Background & Surface (Light Cream & Pure White) -->
+    <color name="background">#F7F8F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="bottom_nav_background">#FFFFFF</color>
+
+    <!-- Accent (Warm Orange) -->
+    <color name="accent">#F2A65A</color>
+    <color name="accent_dark">#D98534</color>
+    <color name="accent_light">#FDF3E7</color>
+
+    <!-- Text Colors (Dark Green & Slate Shades) -->
+    <color name="text_primary">#263C32</color>
+    <color name="text_secondary">#5B7568</color>
+    <color name="text_hint">#98A9A0</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Functional Colors -->
+    <color name="divider">#E2E8E4</color>
+    <color name="stroke_light">#D4DED7</color>
+    <color name="error">#D32F2F</color>
+    <color name="success">#388E3C</color>
+    <color name="rating_gold">#F5A623</color>
+    <color name="shimmer_base">#E0E5E2</color>
+    <color name="shimmer_highlight">#F4F7F5</color>
+    <color name="overlay_dark">#66000000</color>
+    <color name="chip_unselected">#EAEFEA</color>
+
+    <!-- Base Standard -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Expense Breakdown Colors -->
+    <color name="expense_transport">#205C46</color>
+    <color name="expense_transport_light">#E8F0EC</color>
+    <color name="expense_stay">#3B82F6</color>
+    <color name="expense_stay_light">#EFF6FF</color>
+    <color name="expense_food">#F59E0B</color>
+    <color name="expense_food_light">#FEF3C7</color>
+    <color name="expense_activities">#8B5CF6</color>
+    <color name="expense_activities_light">#F5F3FF</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="night_background">#121815</color>
+    <color name="night_surface">#1B2420</color>
+    <color name="night_text_primary">#FFFFFF</color>
+    <color name="night_text_secondary">#A0B3AA</color>
+    <color name="night_text_hint">#66786F</color>
+</resources>
